@@ -1,214 +1,289 @@
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                        HEADER                             -->
-<!-- ═══════════════════════════════════════════════════════════ -->
 
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:dc2626&height=200&section=header&text=Rohan&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Software%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=60&descSize=18" width="100%" alt="Rohan Header" />
+</p>
 
-```
-██████╗  ██████╗ ██╗  ██╗ █████╗ ███╗   ██╗
-██╔══██╗██╔═══██╗██║  ██║██╔══██╗████╗  ██║
-██████╔╝██║   ██║███████║███████║██╔██╗ ██║
-██╔══██╗██║   ██║██╔══██║██╔══██║██║╚██╗██║
-██║  ██║╚██████╔╝██║  ██║██║  ██║██║ ╚████║
-╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝
-```
+<p align="center">
+  <a href="https://github.com/Rohan200511">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=EF4444&center=true&vCenter=true&multiline=false&width=620&height=42&lines=Hi%20there!%20I'm%20Rohan%20%F0%9F%91%8B;Computer%20Science%20Engineer%20%26%20Developer%20%F0%9F%8E%93;Software%20Developer%20%26%20AI%20Enthusiast%20%F0%9F%92%BB;Building%20Scalable%20Software%20%26%20AI%20Solutions%20%F0%9F%A4%96;Turning%20Ideas%20Into%20Working%20Projects%20%E2%9A%A1" width="100%" style="max-width: 620px;" alt="Typing SVG" />
+  </a>
+</p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=2000&pause=500&color=00FFAA&center=true&vCenter=true&width=650&lines=%3E+C%2B%2B+Developer+%2F%2F+DSA+Enthusiast;%3E+500%2B+Problems+Solved+%7C+LeetCode+Top+15%25;%3E+Open+Source+Contributor;%3E+Building+Distributed+Systems+from+India+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing Animation" />
+<p align="center">
+  <a href="https://linkedin.com/in/rrohann" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-DC2626?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://leetcode.com/rohangupta112005" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-Solve-DC2626?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0a0a0a" alt="LeetCode" />
+  </a>
+  &nbsp;
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-DC2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a" alt="Email" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Rohan200511" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-111111?style=for-the-badge&logo=github&logoColor=EF4444&labelColor=0a0a0a" alt="GitHub" />
+  </a>
+</p>
 
-<br/>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=rohan200511&label=PROFILE+VIEWS&color=00ffaa&style=flat-square)](https://github.com/rohan200511)
-&nbsp;
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-rohan--rohan02.vercel.app-00ffaa?style=flat-square&logo=vercel&logoColor=white)](https://rohan-rohan02.vercel.app/)
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                      ABOUT ME                             -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-## `$ whoami`
-
-```cpp
-class Rohan {
-    string college   = "G.L. Bajaj Institute of Technology & Management";
-    string degree    = "B.Tech CSE (AI) | CGPA: 8.25 | 2023–2027";
-    string location  = "Gurugram, Haryana 🇮🇳";
-    string seeking   = "Full-time SDE Opportunities";
-
-    vector<string> askMeAbout = {
-        "C++", "DSA", "Distributed Systems", "Web Development"
-    };
-
-    map<string, int> competitive = {
-        {"LeetCode Problems", 500},
-        {"Peak Rating",       1680},   // Top 15% globally
-        {"LeetCode 365 Days Badge", 1} // consistent grind ✅
-    };
-
-    string motto = "Strive for progress, not perfection 🚀";
-};
-```
-
-- 🎓 Final-year **CSE (AI)** student @ GL Bajaj, Greater Noida — CGPA **8.25/10**
-- 🔧 Built **ShardCore** — a distributed key-value store in C++ with consistent hashing across 5 nodes
-- 🏆 Solved **500+ DSA problems** | LeetCode peak rating **1680** (Top 15% globally)
-- 🌐 Check out my work → [rohan-rohan02.vercel.app](https://rohan-rohan02.vercel.app/)
-- 📫 Reach me at → [rohanr.codes@gmail.com](mailto:rohanr.codes@gmail.com)
-- ⚡ Shortlisted in **Smart India Hackathon (SIH)** internal round
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Rohan200511&label=PROFILE%20VIEWS&color=dc2626&style=for-the-badge" alt="Profile Views" />
+</p>
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                     PROJECTS                              -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+<h2 align="center">🔴 About Me</h2>
 
-## `$ ls projects/`
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&multiline=false&width=600&height=28&lines=Driven+by+curiosity.+Building+for+impact.+Coding+the+future." width="100%" style="max-width: 600px;" alt="Typing Quote" />
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗄️ ShardCore — Distributed KV Store</h3>
-      <p><code>C++</code> &nbsp; <code>Consistent Hashing</code> &nbsp; <code>Multithreading</code></p>
-      <ul>
-        <li>CRUD ops across <strong>5 storage nodes</strong> using consistent hashing</li>
-        <li>Write-Ahead Logging (WAL) for crash recovery & persistence</li>
-        <li>Concurrent request handling via <code>std::thread</code></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💬 ZenTalk — Real-Time Chat App</h3>
-      <p><code>React.js</code> &nbsp; <code>Express.js</code> &nbsp; <code>MongoDB</code></p>
-      <ul>
-        <li>1-to-1 and group messaging with temp group creation</li>
-        <li>MongoDB schema for profiles & chat records</li>
-        <li>Nodemailer for automated email notifications</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>♻️ EcoRewards — E-Waste Platform</h3>
-      <p><code>HTML</code> &nbsp; <code>CSS</code> &nbsp; <code>JavaScript</code> &nbsp; <code>MySQL</code></p>
-      <ul>
-        <li>MySQL schema for users, e-waste submissions & rewards</li>
-        <li>Responsive dashboard for reward tracking & submissions</li>
-        <li>Automated email system for confirmations & updates</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏅 Achievements</h3>
-      <ul>
-        <li>🟠 LeetCode peak rating <strong>1680</strong> — Top 15% globally</li>
-        <li>📅 <strong>LeetCode 365 Days Badge</strong> — consistent daily coding</li>
-        <li>🚀 <strong>SIH shortlisted</strong> — accessibility-focused solution</li>
-        <li>✅ HackerRank: Problem Solving & SQL (Intermediate)</li>
-        <li>🌐 freeCodeCamp: Responsive Web Design</li>
-      </ul>
-    </td>
-  </tr>
+<p align="center">
+  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="340" style="max-width: 100%; border-radius: 12px;" alt="Developer coding animation" />
+</p>
+
+<p align="center">
+  Hey! I'm <b>Rohan</b>, a passionate <b>Computer Science Engineering student</b> specializing in Artificial Intelligence and Machine Learning.<br />
+  I enjoy building scalable software systems, solving DSA problems, and developing AI-powered applications.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-🟢_Building_%26_Learning-111111?style=flat-square" alt="Status" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Degree-B.Tech_CSE_(AI%2FML)-DC2626?style=flat-square" alt="Degree" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Focus-Software_Engineering_%26_AI-111111?style=flat-square" alt="Focus" />
+</p>
+
+<p align="center">
+  💬 <b>Let's Discuss:</b> C++, DSA, AI/ML, Generative AI, Full Stack Development & System Design.<br />
+  ⚡ <b>Philosophy:</b> <i>"Building projects, solving problems, and learning something new every day!"</i>
+</p>
+
+<table width="100%" border="0" align="center">
+<tr>
+<td width="50%" align="center" style="padding: 14px;">
+  <h4>🔭 Flagship Project</h4>
+  <p><a href="https://github.com/Rohan200511/ShardCore" target="_blank"><b>ShardCore</b></a><br /><sub>Distributed Key-Value Store</sub></p>
+</td>
+<td width="50%" align="center" style="padding: 14px;">
+  <h4>🌱 Active Deep Dives</h4>
+  <p><b>DSA & AI/ML</b><br /><sub>Generative AI & System Design</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" style="padding: 14px;">
+  <h4>💻 Developer</h4>
+  <p><b>Software & AI</b><br /><sub>Building Real-World Projects</sub></p>
+</td>
+<td width="50%" align="center" style="padding: 14px;">
+  <h4>🤝 Collaboration</h4>
+  <p><b>AI, Web & C++</b><br /><sub>Open to exciting new projects</sub></p>
+</td>
+</tr>
 </table>
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                    TECH STACK                             -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+<h2 align="center">🔴 Featured Project Spotlight</h2>
 
-## `$ ls skills/`
-
-<div align="center">
-
-**Languages**
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-004482?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d0d0d?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-
-**Web & Databases**
-
-![HTML](https://img.shields.io/badge/HTML5-1a1a2e?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS](https://img.shields.io/badge/CSS3-1a1a2e?style=for-the-badge&logo=css3&logoColor=1572B6)
-![React](https://img.shields.io/badge/React-1a1a2e?style=for-the-badge&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-1a1a2e?style=for-the-badge&logo=mysql&logoColor=00ADEF)
-![MongoDB](https://img.shields.io/badge/MongoDB-1a1a2e?style=for-the-badge&logo=mongodb&logoColor=47A248)
-
-**Core CS & Tools**
-
-![DSA](https://img.shields.io/badge/DSA-00ffaa?style=for-the-badge&logoColor=black)
-![OOP](https://img.shields.io/badge/OOP-00ffaa?style=for-the-badge&logoColor=black)
-![OS](https://img.shields.io/badge/OS-1a1a2e?style=for-the-badge&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-1a1a2e?style=for-the-badge&logo=git&logoColor=F05032)
-![VS Code](https://img.shields.io/badge/VS_Code-1a1a2e?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC)
-
-</div>
+<table width="100%" border="0" align="center">
+<tr>
+<td align="center" style="padding: 22px;">
+  <h3>⚡ ShardCore — Distributed Key-Value Store</h3>
+  <p><i>A distributed key-value store built in C++ with consistent hashing, write-ahead logging, multithreading, and TCP sockets.</i></p>
+  <br />
+  <p>
+    <a href="https://github.com/Rohan200511/ShardCore" target="_blank">
+      <img src="https://img.shields.io/badge/Source%20Code-💻%20View%20Project-DC2626?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a" alt="Source Code" />
+    </a>
+  </p>
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                    CONNECT                                -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+<h2 align="center">🚀 Other Projects</h2>
 
-## `$ curl connect/`
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rrohann)
-[![LeetCode](https://img.shields.io/badge/LeetCode-F89F1B?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/rohangupta112005)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rohan200511)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rohan_gupta_._)
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                  GITHUB STATS                             -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-## `$ git log --stats`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=rohan200511&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ffaa&icon_color=00ffaa&text_color=c9d1d9" width="49%" alt="GitHub Stats"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rohan200511&theme=tokyonight&hide_border=true&background=0d1117&ring=00ffaa&fire=ff6e6e&currStreakLabel=00ffaa" width="49%" alt="Streak Stats"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohan200511&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ffaa&text_color=c9d1d9" width="40%" alt="Top Languages"/>
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                  ACTIVITY GRAPH                           -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-## `$ git activity`
-
-<div align="center">
-
-[![Rohan's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rohan200511&theme=react-dark&hide_border=true&bg_color=0d1117&color=00ffaa&line=00ffaa&point=ffffff)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
+<table width="100%" border="0" align="center">
+<tr>
+<td width="50%" align="center" style="padding: 14px;">
+  <h4>🔍 DeepTrace</h4>
+  <p><b>Multi-Agent Research System</b><br /><sub>LangGraph • LLMs • Tavily • Streamlit</sub></p>
+  <a href="https://github.com/Rohan200511" target="_blank">
+    <img src="https://img.shields.io/badge/View-Project-DC2626?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a" alt="Project" />
+  </a>
+</td>
+<td width="50%" align="center" style="padding: 14px;">
+  <h4>🎓 CourseMate AI</h4>
+  <p><b>AI-Powered RAG Application</b><br /><sub>RAG • ChromaDB • Chunking • MMR</sub></p>
+  <a href="https://github.com/Rohan200511" target="_blank">
+    <img src="https://img.shields.io/badge/View-Project-DC2626?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a" alt="Project" />
+  </a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" style="padding: 14px;">
+  <h4>💬 ZenTalk</h4>
+  <p><b>Real-Time Chat Application</b><br /><sub>React.js • Express.js • MongoDB</sub></p>
+  <a href="https://github.com/Rohan200511" target="_blank">
+    <img src="https://img.shields.io/badge/View-Project-DC2626?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a" alt="Project" />
+  </a>
+</td>
+<td width="50%" align="center" style="padding: 14px;">
+  <h4>⚡ ShardCore</h4>
+  <p><b>Distributed Key-Value Store</b><br /><sub>C++ • Consistent Hashing • WAL</sub></p>
+  <a href="https://github.com/Rohan200511/ShardCore" target="_blank">
+    <img src="https://img.shields.io/badge/View-Project-DC2626?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a" alt="Project" />
+  </a>
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                     QUOTE                                 -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+<h2 align="center">🧩 LeetCode Problem Solving</h2>
 
-<div align="center">
+<p align="center"><i>Live real-time tracker of coding challenges & algorithmic problem-solving milestones.</i></p>
 
-```
-╔══════════════════════════════════════════════════════╗
-║   "Strive for progress, not perfection."   🚀        ║
-╚══════════════════════════════════════════════════════╝
-```
+<p align="center">
+  <a href="https://leetcode.com/rohangupta112005/" target="_blank">
+    <img src="https://leetcard.jacoblin.cool/rohangupta112005?theme=dark&font=Karma&border=0&radius=12" width="100%" style="max-width: 480px;" alt="LeetCode Live Stats Card" />
+  </a>
+</p>
 
-*— happy coding, Rohan*
+<p align="center">
+  <a href="https://leetcode.com/rohangupta112005/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-Visit_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=0a0a0a" alt="LeetCode Profile" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://leetcode.com/rohangupta112005/" target="_blank">
+    <img src="https://img.shields.io/badge/Problems_Solved-Live_Tracker-DC2626?style=for-the-badge&logo=target&logoColor=white&labelColor=0a0a0a" alt="Problems Solved" />
+  </a>
+</p>
 
-</div>
+---
+
+
+---
+
+<h2 align="center">🛠️ Tech Stack & Skills</h2>
+
+<p align="center"><b>Programming Languages</b></p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cpp,python&theme=dark" width="100%" style="max-width: 220px;" alt="C++ and Python" />
+  </a>
+</p>
+
+<p align="center"><b>Databases</b></p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" width="100%" style="max-width: 220px;" alt="MySQL and MongoDB" />
+  </a>
+</p>
+
+<p align="center"><b>AI & Machine Learning</b></p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="100%" style="max-width: 100px;" alt="TensorFlow" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-0a0a0a?style=for-the-badge&logo=numpy&logoColor=EF4444" alt="NumPy" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Pandas-0a0a0a?style=for-the-badge&logo=pandas&logoColor=EF4444" alt="Pandas" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Matplotlib-0a0a0a?style=for-the-badge&logo=python&logoColor=EF4444" alt="Matplotlib" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Seaborn-0a0a0a?style=for-the-badge&logo=python&logoColor=EF4444" alt="Seaborn" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Scikit--Learn-0a0a0a?style=for-the-badge&logo=scikit-learn&logoColor=EF4444" alt="Scikit-Learn" />
+</p>
+
+<p align="center"><b>Generative AI</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-0a0a0a?style=for-the-badge&logo=chainlink&logoColor=EF4444" alt="LangChain" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/LangGraph-0a0a0a?style=for-the-badge&logo=graphql&logoColor=EF4444" alt="LangGraph" />
+</p>
+
+<p align="center"><b>Tools</b></p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github&theme=dark" width="100%" style="max-width: 150px;" alt="Git and GitHub" />
+  </a>
+</p>
+
+------
+
+<h2 align="center">📊 GitHub Analytics & Activity</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Rohan200511&show_icons=true&bg_color=0a0a0a&title_color=ef4444&text_color=f3f4f6&icon_color=ef4444&border_color=ef4444&border_radius=8" width="100%" style="max-width: 440px;" alt="GitHub Stats" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Rohan200511&layout=compact&bg_color=0a0a0a&title_color=ef4444&text_color=f3f4f6&border_color=ef4444&border_radius=8" width="100%" style="max-width: 350px;" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rohan200511&theme=blood&hide_border=false&border=ef4444&background=0a0a0a&ring=ef4444&fire=ef4444&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ef4444&sideLabels=ef4444&dates=999999" width="100%" style="max-width: 480px;" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="assets/quote.svg" width="100%" style="max-width: 720px;" alt="Code and Art Quote" />
+</p>
+
+---
+
+<h2 align="center">⚡ Contribution Journey</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake Animation" />
+</p>
+
+---
+
+<h2 align="center">📬 Let's Connect & Collaborate</h2>
+
+<p align="center"><i>Whether you want to discuss software development, AI, system architecture, or just say hello — feel free to connect!</i></p>
+
+<table border="0" align="center">
+<tr>
+<td align="center" width="220" style="padding: 16px;">
+  <a href="https://www.linkedin.com/in/rrohann/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="60" height="60" alt="LinkedIn" />
+    <br /><br />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-DC2626?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn" />
+  </a>
+  <br />
+  <sub><b>Professional Network</b></sub>
+</td>
+<td align="center" width="220" style="padding: 16px;">
+  <a href="https://leetcode.com/rohangupta112005/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=leetcode" width="60" height="60" alt="LeetCode" />
+    <br /><br />
+    <img src="https://img.shields.io/badge/LeetCode-Solve-DC2626?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0a0a0a" alt="LeetCode" />
+  </a>
+  <br />
+  <sub><b>Problem Solving</b></sub>
+</td>
+<td align="center" width="220" style="padding: 16px;">
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="60" height="60" alt="Gmail" />
+    <br /><br />
+    <img src="https://img.shields.io/badge/Email-Contact_Me-DC2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a" alt="Email" />
+  </a>
+  <br />
+  <sub><b>Direct Collaboration</b></sub>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Footer" />
+</p>
