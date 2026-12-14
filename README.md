@@ -6,7 +6,7 @@ I build distributed systems and AI applications. Final-year B.Tech student (CSE 
 struct Rohan {
     string role      = "Software Developer | AI/ML";
     string education = "B.Tech CSE (AI), G.L. Bajaj Institute of Technology and Management";
-    string languages[] = {"C++", "Python", "JavaScript"};
+    string languages[] = {"C++", "Python", "Java"};
     string focus[]     = {"Distributed Systems", "DSA", "GenAI / RAG", "Full Stack"};
     string status      = "Open to SDE internships";
 };
